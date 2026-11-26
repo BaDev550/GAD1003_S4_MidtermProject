@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 0fd8c28b8fd2d884eb0cb4bbffc7b3a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4853783642869342653
+    second: ogre-all_normal_0
+  - first:
+      213: -1875859414023717401
+    second: ogre-all_normal_1
+  - first:
+      213: 101865297833368781
+    second: ogre-all_normal_2
+  - first:
+      213: -3991381507364733225
+    second: ogre-all_normal_3
+  - first:
+      213: 8395622497543183344
+    second: ogre-all_normal_4
+  - first:
+      213: -6757278388458295173
+    second: ogre-all_normal_5
+  - first:
+      213: -8526143374947833002
+    second: ogre-all_normal_6
+  - first:
+      213: 6694803193007470743
+    second: ogre-all_normal_7
+  - first:
+      213: 5642927475537236619
+    second: ogre-all_normal_8
+  - first:
+      213: -7463690487495181900
+    second: ogre-all_normal_9
+  - first:
+      213: -2849999400154417065
+    second: ogre-all_normal_10
+  - first:
+      213: 5964951893972006118
+    second: ogre-all_normal_11
+  - first:
+      213: 7352121354590702028
+    second: ogre-all_normal_12
+  - first:
+      213: 2977582212649729338
+    second: ogre-all_normal_13
+  - first:
+      213: -8155276502486368626
+    second: ogre-all_normal_14
+  - first:
+      213: -2137005957113768906
+    second: ogre-all_normal_15
+  - first:
+      213: -2238336713789244846
+    second: ogre-all_normal_16
+  - first:
+      213: -6840020951199793747
+    second: ogre-all_normal_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 1
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 1
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ogre-all_normal_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 159
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34edb264e75e3acb0800000000000000
+      internalID: -4853783642869342653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 159
+        width: 55
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed3b8a3dcb97f5e0800000000000000
+      internalID: -1875859414023717401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_2
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 159
+        width: 55
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc1c4cd2f5e96100800000000000000
+      internalID: 101865297833368781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_3
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 159
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de36729aa3cb98c0800000000000000
+      internalID: -3991381507364733225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_4
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 159
+        width: 57
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbd65afd2e338470800000000000000
+      internalID: 8395622497543183344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_5
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 159
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70f4877b135932a0800000000000000
+      internalID: -6757278388458295173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_6
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 79
+        width: 66
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b2f2026cd0da980800000000000000
+      internalID: -8526143374947833002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 79
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7987c509808b8ec50800000000000000
+      internalID: 6694803193007470743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_8
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 79
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8250b834a4bf4e40800000000000000
+      internalID: 5642927475537236619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_9
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 79
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b93363cb05ab6890800000000000000
+      internalID: -7463690487495181900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_10
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 0
+        width: 66
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75838bf35a4c278d0800000000000000
+      internalID: -2849999400154417065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_11
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4be76d424c7c250800000000000000
+      internalID: 5964951893972006118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_12
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 0
+        width: 59
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc941f53b6bf70660800000000000000
+      internalID: 7352121354590702028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_13
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 0
+        width: 59
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d328a1f3f725920800000000000000
+      internalID: 2977582212649729338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_14
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 0
+        width: 93
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8eb530ca33a2de80800000000000000
+      internalID: -8155276502486368626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_15
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 0
+        width: 91
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63417538764d752e0800000000000000
+      internalID: -2137005957113768906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_16
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 96
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a70e63e94dfe0e0800000000000000
+      internalID: -2238336713789244846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ogre-all_normal_17
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 0
+        width: 83
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadb1835f2d5311a0800000000000000
+      internalID: -6840020951199793747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ogre-all_normal_0: -4853783642869342653
+      ogre-all_normal_1: -1875859414023717401
+      ogre-all_normal_10: -2849999400154417065
+      ogre-all_normal_11: 5964951893972006118
+      ogre-all_normal_12: 7352121354590702028
+      ogre-all_normal_13: 2977582212649729338
+      ogre-all_normal_14: -8155276502486368626
+      ogre-all_normal_15: -2137005957113768906
+      ogre-all_normal_16: -2238336713789244846
+      ogre-all_normal_17: -6840020951199793747
+      ogre-all_normal_2: 101865297833368781
+      ogre-all_normal_3: -3991381507364733225
+      ogre-all_normal_4: 8395622497543183344
+      ogre-all_normal_5: -6757278388458295173
+      ogre-all_normal_6: -8526143374947833002
+      ogre-all_normal_7: 6694803193007470743
+      ogre-all_normal_8: 5642927475537236619
+      ogre-all_normal_9: -7463690487495181900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
